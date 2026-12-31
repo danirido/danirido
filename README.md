@@ -30,5 +30,5 @@ Prototipe asisten kesehatan dengan chat.<br><sub>React, TypeScript, Tailwind CSS
 
 <p align="center">
 <a href="https://www.linkedin.com/in/muhammad-ridho-ramadani-3963431a1/"><img src="linkedin.svg" width="49%" alt="LinkedIn"></a>
-<a href="mailto:mohamaddani2004@gmail.com"><img src="email.svg" width="49%" alt="Email"></a>
+<a href="mailto:muhammadridhoramadanni@gmail.com"><img src="email.svg" width="49%" alt="Email"></a>
 </p>
